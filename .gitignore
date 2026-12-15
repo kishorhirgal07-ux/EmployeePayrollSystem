@@ -1,0 +1,22 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# IDE files
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+
+# Generated at runtime
+data/logs/*.log
+data/reports/*
+data/attendance/*
+data/backup/*
+!data/**/.gitkeep
+
+# External jars (download separately)
+lib/
+*.jar
