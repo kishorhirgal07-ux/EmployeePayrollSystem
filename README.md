@@ -27,9 +27,8 @@ data/          folders used for logs, reports, backups (created at runtime)
 
 ## Setup
 1. **Install** Java (JDK) and MySQL.
-2. **Create the database** named `emp_payroll_db1` and create the tables
-   (`users`, `departments`, `employees`, `attendance`, `salary`, `payroll`).
-   Put your SQL script in `database/schema.sql`.
+2. **Run** database/schema.sql in MySQL to create the database and tables.
+   Log in with username admin and password admin123, then change the password.
 3. **Download the jars** and add them to the project build path:
    MySQL Connector/J, iText 5.5.13.3, jakarta.mail 1.6.7, activation 1.1.1.
 4. **Edit** `src/com/employee/util/Constants.java`:
