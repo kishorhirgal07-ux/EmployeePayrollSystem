@@ -39,5 +39,3 @@ data/          folders used for logs, reports, backups (created at runtime)
 
 > Never commit your real passwords. Keep placeholders in the code you push.
 
-## Author
-Payal Hodgar
